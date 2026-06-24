@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 3b0d02ad9f27efd2ad6bd608a52840c1336e6551
+  commit: 3f3d3722b958ffbf41d75eb9740c0c03e60bcba6
   directory: src/s3-tables-mcp-server
 config:
   description: Configure AWS credentials for S3 Tables access
